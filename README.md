@@ -32,3 +32,5 @@ NotebookLM currently snapshots web URLs when they are added. This extension prov
 - Open a notebook in NotebookLM.
 - Click **Refresh web sources**.
 - Watch the log for progress and any URLs that must be re-added manually.
+- If a refresh is interrupted, click **Restore last detected URLs** to re-add the most recent URL snapshot without removing any existing sources.
+- If automatic URL detection fails, the extension prompts for manual URL paste (one URL per line) and can restore from that snapshot.
