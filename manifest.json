@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "NotebookLM Web Source Refresher",
+  "description": "Adds a manual refresh workflow for NotebookLM web URL sources by re-adding links in batch.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://notebooklm.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://notebooklm.google.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "css": [
+        "src/styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "NotebookLM Web Source Refresher"
+  }
+}
